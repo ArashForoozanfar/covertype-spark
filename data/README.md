@@ -25,19 +25,3 @@ Expected SHA-256 of `covtype.data`:
 
 The source is a headerless CSV with 581,012 rows, 54 predictor columns and one
 target column. Column names and label mapping are defined in each notebook.
-
-## Use an existing dataset
-
-To avoid another download, create `data/raw/` in this submission directory and
-copy either of these files from the original working directory:
-
-- `covertype-spark/data/raw/covtype.data`: the notebook reads and checks it directly.
-- `covertype-spark/data/raw/covtype.data.gz`: the notebook decompresses and checks it.
-
-Only one is needed initially. Copy the file, keeping the original archive intact.
-No notebook code change is needed. The Docker image and Python dependencies must
-also be installed in advance for a fully offline run.
-
-Raw files created or copied here are excluded from Git by `.gitignore`. The
-public repository uses the automatic-download route. A hash mismatch must be
-investigated rather than bypassed by changing the expected checksum.
