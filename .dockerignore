@@ -1,0 +1,4 @@
+# Dockerfile only needs the Python dependency list as build context.
+*
+!Dockerfile
+!requirements.txt

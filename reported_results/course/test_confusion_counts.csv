@@ -1,0 +1,197 @@
+model_id,true_label,predicted_label,true_class,predicted_class,count,true_support,within_true_class_fraction
+final_lr,0,0,Spruce/Fir,Spruce/Fir,22015,31776,0.6928184793554885
+final_lr,0,1,Spruce/Fir,Lodgepole Pine,9119,31776,0.28697759315206445
+final_lr,0,2,Spruce/Fir,Ponderosa Pine,15,31776,0.0004720543806646526
+final_lr,0,3,Spruce/Fir,Cottonwood/Willow,0,31776,0.0
+final_lr,0,4,Spruce/Fir,Aspen,0,31776,0.0
+final_lr,0,5,Spruce/Fir,Douglas-fir,2,31776,6.294058408862034e-05
+final_lr,0,6,Spruce/Fir,Krummholz,625,31776,0.019668932527693857
+final_lr,1,0,Lodgepole Pine,Spruce/Fir,7577,42496,0.17829913403614459
+final_lr,1,1,Lodgepole Pine,Lodgepole Pine,33969,42496,0.7993458207831325
+final_lr,1,2,Lodgepole Pine,Ponderosa Pine,682,42496,0.016048569277108432
+final_lr,1,3,Lodgepole Pine,Cottonwood/Willow,3,42496,7.059487951807229e-05
+final_lr,1,4,Lodgepole Pine,Aspen,25,42496,0.0005882906626506025
+final_lr,1,5,Lodgepole Pine,Douglas-fir,173,42496,0.004070971385542169
+final_lr,1,6,Lodgepole Pine,Krummholz,67,42496,0.0015766189759036145
+final_lr,2,0,Ponderosa Pine,Spruce/Fir,0,5364,0.0
+final_lr,2,1,Ponderosa Pine,Lodgepole Pine,477,5364,0.08892617449664429
+final_lr,2,2,Ponderosa Pine,Ponderosa Pine,4528,5364,0.8441461595824012
+final_lr,2,3,Ponderosa Pine,Cottonwood/Willow,86,5364,0.01603281133482476
+final_lr,2,4,Ponderosa Pine,Aspen,5,5364,0.0009321401938851603
+final_lr,2,5,Ponderosa Pine,Douglas-fir,268,5364,0.049962714392244596
+final_lr,2,6,Ponderosa Pine,Krummholz,0,5364,0.0
+final_lr,3,0,Cottonwood/Willow,Spruce/Fir,0,413,0.0
+final_lr,3,1,Cottonwood/Willow,Lodgepole Pine,0,413,0.0
+final_lr,3,2,Cottonwood/Willow,Ponderosa Pine,250,413,0.6053268765133172
+final_lr,3,3,Cottonwood/Willow,Cottonwood/Willow,121,413,0.2929782082324455
+final_lr,3,4,Cottonwood/Willow,Aspen,0,413,0.0
+final_lr,3,5,Cottonwood/Willow,Douglas-fir,42,413,0.1016949152542373
+final_lr,3,6,Cottonwood/Willow,Krummholz,0,413,0.0
+final_lr,4,0,Aspen,Spruce/Fir,4,1425,0.002807017543859649
+final_lr,4,1,Aspen,Lodgepole Pine,1354,1425,0.9501754385964912
+final_lr,4,2,Aspen,Ponderosa Pine,54,1425,0.037894736842105266
+final_lr,4,3,Aspen,Cottonwood/Willow,0,1425,0.0
+final_lr,4,4,Aspen,Aspen,10,1425,0.007017543859649123
+final_lr,4,5,Aspen,Douglas-fir,3,1425,0.002105263157894737
+final_lr,4,6,Aspen,Krummholz,0,1425,0.0
+final_lr,5,0,Douglas-fir,Spruce/Fir,0,2606,0.0
+final_lr,5,1,Douglas-fir,Lodgepole Pine,693,2606,0.2659247889485802
+final_lr,5,2,Douglas-fir,Ponderosa Pine,1402,2606,0.5379892555640828
+final_lr,5,3,Douglas-fir,Cottonwood/Willow,18,2606,0.006907137375287797
+final_lr,5,4,Douglas-fir,Aspen,11,2606,0.00422102839600921
+final_lr,5,5,Douglas-fir,Douglas-fir,482,2606,0.1849577897160399
+final_lr,5,6,Douglas-fir,Krummholz,0,2606,0.0
+final_lr,6,0,Krummholz,Spruce/Fir,1406,3077,0.4569385765355866
+final_lr,6,1,Krummholz,Lodgepole Pine,26,3077,0.008449788755281119
+final_lr,6,2,Krummholz,Ponderosa Pine,0,3077,0.0
+final_lr,6,3,Krummholz,Cottonwood/Willow,0,3077,0.0
+final_lr,6,4,Krummholz,Aspen,0,3077,0.0
+final_lr,6,5,Krummholz,Douglas-fir,0,3077,0.0
+final_lr,6,6,Krummholz,Krummholz,1645,3077,0.5346116347091323
+final_dt,0,0,Spruce/Fir,Spruce/Fir,25757,31776,0.810580312185297
+final_dt,0,1,Spruce/Fir,Lodgepole Pine,5784,31776,0.18202416918429004
+final_dt,0,2,Spruce/Fir,Ponderosa Pine,3,31776,9.441087613293051e-05
+final_dt,0,3,Spruce/Fir,Cottonwood/Willow,0,31776,0.0
+final_dt,0,4,Spruce/Fir,Aspen,17,31776,0.0005349949647532729
+final_dt,0,5,Spruce/Fir,Douglas-fir,6,31776,0.00018882175226586103
+final_dt,0,6,Spruce/Fir,Krummholz,209,31776,0.006577291037260825
+final_dt,1,0,Lodgepole Pine,Spruce/Fir,3411,42496,0.0802663780120482
+final_dt,1,1,Lodgepole Pine,Lodgepole Pine,38643,42496,0.9093326430722891
+final_dt,1,2,Lodgepole Pine,Ponderosa Pine,163,42496,0.0038356551204819277
+final_dt,1,3,Lodgepole Pine,Cottonwood/Willow,0,42496,0.0
+final_dt,1,4,Lodgepole Pine,Aspen,105,42496,0.00247082078313253
+final_dt,1,5,Lodgepole Pine,Douglas-fir,161,42496,0.0037885918674698794
+final_dt,1,6,Lodgepole Pine,Krummholz,13,42496,0.00030591114457831326
+final_dt,2,0,Ponderosa Pine,Spruce/Fir,1,5364,0.00018642803877703205
+final_dt,2,1,Ponderosa Pine,Lodgepole Pine,387,5364,0.07214765100671142
+final_dt,2,2,Ponderosa Pine,Ponderosa Pine,4496,5364,0.8381804623415362
+final_dt,2,3,Ponderosa Pine,Cottonwood/Willow,37,5364,0.006897837434750187
+final_dt,2,4,Ponderosa Pine,Aspen,8,5364,0.0014914243102162564
+final_dt,2,5,Ponderosa Pine,Douglas-fir,435,5364,0.08109619686800895
+final_dt,2,6,Ponderosa Pine,Krummholz,0,5364,0.0
+final_dt,3,0,Cottonwood/Willow,Spruce/Fir,0,413,0.0
+final_dt,3,1,Cottonwood/Willow,Lodgepole Pine,0,413,0.0
+final_dt,3,2,Cottonwood/Willow,Ponderosa Pine,77,413,0.1864406779661017
+final_dt,3,3,Cottonwood/Willow,Cottonwood/Willow,314,413,0.7602905569007264
+final_dt,3,4,Cottonwood/Willow,Aspen,0,413,0.0
+final_dt,3,5,Cottonwood/Willow,Douglas-fir,22,413,0.053268765133171914
+final_dt,3,6,Cottonwood/Willow,Krummholz,0,413,0.0
+final_dt,4,0,Aspen,Spruce/Fir,40,1425,0.028070175438596492
+final_dt,4,1,Aspen,Lodgepole Pine,838,1425,0.5880701754385965
+final_dt,4,2,Aspen,Ponderosa Pine,11,1425,0.0077192982456140355
+final_dt,4,3,Aspen,Cottonwood/Willow,0,1425,0.0
+final_dt,4,4,Aspen,Aspen,534,1425,0.37473684210526315
+final_dt,4,5,Aspen,Douglas-fir,2,1425,0.0014035087719298245
+final_dt,4,6,Aspen,Krummholz,0,1425,0.0
+final_dt,5,0,Douglas-fir,Spruce/Fir,12,2606,0.004604758250191865
+final_dt,5,1,Douglas-fir,Lodgepole Pine,476,2606,0.18265541059094398
+final_dt,5,2,Douglas-fir,Ponderosa Pine,426,2606,0.1634689178818112
+final_dt,5,3,Douglas-fir,Cottonwood/Willow,23,2606,0.008825786646201074
+final_dt,5,4,Douglas-fir,Aspen,5,2606,0.001918649270913277
+final_dt,5,5,Douglas-fir,Douglas-fir,1664,2606,0.6385264773599386
+final_dt,5,6,Douglas-fir,Krummholz,0,2606,0.0
+final_dt,6,0,Krummholz,Spruce/Fir,364,3077,0.11829704257393565
+final_dt,6,1,Krummholz,Lodgepole Pine,50,3077,0.016249593760155997
+final_dt,6,2,Krummholz,Ponderosa Pine,0,3077,0.0
+final_dt,6,3,Krummholz,Cottonwood/Willow,0,3077,0.0
+final_dt,6,4,Krummholz,Aspen,0,3077,0.0
+final_dt,6,5,Krummholz,Douglas-fir,0,3077,0.0
+final_dt,6,6,Krummholz,Krummholz,2663,3077,0.8654533636659083
+final_gnb_numeric,0,0,Spruce/Fir,Spruce/Fir,21526,31776,0.6774295065458208
+final_gnb_numeric,0,1,Spruce/Fir,Lodgepole Pine,7933,31776,0.24965382678751258
+final_gnb_numeric,0,2,Spruce/Fir,Ponderosa Pine,215,31776,0.0067661127895266866
+final_gnb_numeric,0,3,Spruce/Fir,Cottonwood/Willow,0,31776,0.0
+final_gnb_numeric,0,4,Spruce/Fir,Aspen,295,31776,0.0092837361530715
+final_gnb_numeric,0,5,Spruce/Fir,Douglas-fir,107,31776,0.003367321248741188
+final_gnb_numeric,0,6,Spruce/Fir,Krummholz,1700,31776,0.05349949647532729
+final_gnb_numeric,1,0,Lodgepole Pine,Spruce/Fir,10291,42496,0.24216396837349397
+final_gnb_numeric,1,1,Lodgepole Pine,Lodgepole Pine,27750,42496,0.6530026355421686
+final_gnb_numeric,1,2,Lodgepole Pine,Ponderosa Pine,1826,42496,0.04296875
+final_gnb_numeric,1,3,Lodgepole Pine,Cottonwood/Willow,5,42496,0.00011765813253012048
+final_gnb_numeric,1,4,Lodgepole Pine,Aspen,1142,42496,0.02687311746987952
+final_gnb_numeric,1,5,Lodgepole Pine,Douglas-fir,874,42496,0.02056664156626506
+final_gnb_numeric,1,6,Lodgepole Pine,Krummholz,608,42496,0.01430722891566265
+final_gnb_numeric,2,0,Ponderosa Pine,Spruce/Fir,0,5364,0.0
+final_gnb_numeric,2,1,Ponderosa Pine,Lodgepole Pine,1079,5364,0.2011558538404176
+final_gnb_numeric,2,2,Ponderosa Pine,Ponderosa Pine,3494,5364,0.65137956748695
+final_gnb_numeric,2,3,Ponderosa Pine,Cottonwood/Willow,179,5364,0.03337061894108874
+final_gnb_numeric,2,4,Ponderosa Pine,Aspen,10,5364,0.0018642803877703207
+final_gnb_numeric,2,5,Ponderosa Pine,Douglas-fir,602,5364,0.1122296793437733
+final_gnb_numeric,2,6,Ponderosa Pine,Krummholz,0,5364,0.0
+final_gnb_numeric,3,0,Cottonwood/Willow,Spruce/Fir,0,413,0.0
+final_gnb_numeric,3,1,Cottonwood/Willow,Lodgepole Pine,0,413,0.0
+final_gnb_numeric,3,2,Cottonwood/Willow,Ponderosa Pine,164,413,0.39709443099273606
+final_gnb_numeric,3,3,Cottonwood/Willow,Cottonwood/Willow,196,413,0.4745762711864407
+final_gnb_numeric,3,4,Cottonwood/Willow,Aspen,0,413,0.0
+final_gnb_numeric,3,5,Cottonwood/Willow,Douglas-fir,53,413,0.12832929782082325
+final_gnb_numeric,3,6,Cottonwood/Willow,Krummholz,0,413,0.0
+final_gnb_numeric,4,0,Aspen,Spruce/Fir,0,1425,0.0
+final_gnb_numeric,4,1,Aspen,Lodgepole Pine,1014,1425,0.7115789473684211
+final_gnb_numeric,4,2,Aspen,Ponderosa Pine,56,1425,0.03929824561403509
+final_gnb_numeric,4,3,Aspen,Cottonwood/Willow,0,1425,0.0
+final_gnb_numeric,4,4,Aspen,Aspen,322,1425,0.22596491228070176
+final_gnb_numeric,4,5,Aspen,Douglas-fir,33,1425,0.023157894736842106
+final_gnb_numeric,4,6,Aspen,Krummholz,0,1425,0.0
+final_gnb_numeric,5,0,Douglas-fir,Spruce/Fir,0,2606,0.0
+final_gnb_numeric,5,1,Douglas-fir,Lodgepole Pine,460,2606,0.17651573292402148
+final_gnb_numeric,5,2,Douglas-fir,Ponderosa Pine,1236,2606,0.4742900997697621
+final_gnb_numeric,5,3,Douglas-fir,Cottonwood/Willow,73,2606,0.028012279355333843
+final_gnb_numeric,5,4,Douglas-fir,Aspen,18,2606,0.006907137375287797
+final_gnb_numeric,5,5,Douglas-fir,Douglas-fir,819,2606,0.3142747505755948
+final_gnb_numeric,5,6,Douglas-fir,Krummholz,0,2606,0.0
+final_gnb_numeric,6,0,Krummholz,Spruce/Fir,2200,3077,0.7149821254468638
+final_gnb_numeric,6,1,Krummholz,Lodgepole Pine,9,3077,0.0029249268768280793
+final_gnb_numeric,6,2,Krummholz,Ponderosa Pine,19,3077,0.006174845628859279
+final_gnb_numeric,6,3,Krummholz,Cottonwood/Willow,0,3077,0.0
+final_gnb_numeric,6,4,Krummholz,Aspen,0,3077,0.0
+final_gnb_numeric,6,5,Krummholz,Douglas-fir,0,3077,0.0
+final_gnb_numeric,6,6,Krummholz,Krummholz,849,3077,0.2759181020474488
+majority_reference,0,0,Spruce/Fir,Spruce/Fir,0,31776,0.0
+majority_reference,0,1,Spruce/Fir,Lodgepole Pine,31776,31776,1.0
+majority_reference,0,2,Spruce/Fir,Ponderosa Pine,0,31776,0.0
+majority_reference,0,3,Spruce/Fir,Cottonwood/Willow,0,31776,0.0
+majority_reference,0,4,Spruce/Fir,Aspen,0,31776,0.0
+majority_reference,0,5,Spruce/Fir,Douglas-fir,0,31776,0.0
+majority_reference,0,6,Spruce/Fir,Krummholz,0,31776,0.0
+majority_reference,1,0,Lodgepole Pine,Spruce/Fir,0,42496,0.0
+majority_reference,1,1,Lodgepole Pine,Lodgepole Pine,42496,42496,1.0
+majority_reference,1,2,Lodgepole Pine,Ponderosa Pine,0,42496,0.0
+majority_reference,1,3,Lodgepole Pine,Cottonwood/Willow,0,42496,0.0
+majority_reference,1,4,Lodgepole Pine,Aspen,0,42496,0.0
+majority_reference,1,5,Lodgepole Pine,Douglas-fir,0,42496,0.0
+majority_reference,1,6,Lodgepole Pine,Krummholz,0,42496,0.0
+majority_reference,2,0,Ponderosa Pine,Spruce/Fir,0,5364,0.0
+majority_reference,2,1,Ponderosa Pine,Lodgepole Pine,5364,5364,1.0
+majority_reference,2,2,Ponderosa Pine,Ponderosa Pine,0,5364,0.0
+majority_reference,2,3,Ponderosa Pine,Cottonwood/Willow,0,5364,0.0
+majority_reference,2,4,Ponderosa Pine,Aspen,0,5364,0.0
+majority_reference,2,5,Ponderosa Pine,Douglas-fir,0,5364,0.0
+majority_reference,2,6,Ponderosa Pine,Krummholz,0,5364,0.0
+majority_reference,3,0,Cottonwood/Willow,Spruce/Fir,0,413,0.0
+majority_reference,3,1,Cottonwood/Willow,Lodgepole Pine,413,413,1.0
+majority_reference,3,2,Cottonwood/Willow,Ponderosa Pine,0,413,0.0
+majority_reference,3,3,Cottonwood/Willow,Cottonwood/Willow,0,413,0.0
+majority_reference,3,4,Cottonwood/Willow,Aspen,0,413,0.0
+majority_reference,3,5,Cottonwood/Willow,Douglas-fir,0,413,0.0
+majority_reference,3,6,Cottonwood/Willow,Krummholz,0,413,0.0
+majority_reference,4,0,Aspen,Spruce/Fir,0,1425,0.0
+majority_reference,4,1,Aspen,Lodgepole Pine,1425,1425,1.0
+majority_reference,4,2,Aspen,Ponderosa Pine,0,1425,0.0
+majority_reference,4,3,Aspen,Cottonwood/Willow,0,1425,0.0
+majority_reference,4,4,Aspen,Aspen,0,1425,0.0
+majority_reference,4,5,Aspen,Douglas-fir,0,1425,0.0
+majority_reference,4,6,Aspen,Krummholz,0,1425,0.0
+majority_reference,5,0,Douglas-fir,Spruce/Fir,0,2606,0.0
+majority_reference,5,1,Douglas-fir,Lodgepole Pine,2606,2606,1.0
+majority_reference,5,2,Douglas-fir,Ponderosa Pine,0,2606,0.0
+majority_reference,5,3,Douglas-fir,Cottonwood/Willow,0,2606,0.0
+majority_reference,5,4,Douglas-fir,Aspen,0,2606,0.0
+majority_reference,5,5,Douglas-fir,Douglas-fir,0,2606,0.0
+majority_reference,5,6,Douglas-fir,Krummholz,0,2606,0.0
+majority_reference,6,0,Krummholz,Spruce/Fir,0,3077,0.0
+majority_reference,6,1,Krummholz,Lodgepole Pine,3077,3077,1.0
+majority_reference,6,2,Krummholz,Ponderosa Pine,0,3077,0.0
+majority_reference,6,3,Krummholz,Cottonwood/Willow,0,3077,0.0
+majority_reference,6,4,Krummholz,Aspen,0,3077,0.0
+majority_reference,6,5,Krummholz,Douglas-fir,0,3077,0.0
+majority_reference,6,6,Krummholz,Krummholz,0,3077,0.0

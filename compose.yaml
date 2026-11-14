@@ -1,0 +1,87 @@
+name: covertype
+
+x-runtime: &runtime
+  image: covertype-spark:3.5.7
+  build: .
+  platform: linux/arm64
+  init: true
+  working_dir: /workspace
+  volumes:
+    - .:/workspace
+  networks:
+    - spark-network
+
+x-worker: &worker
+  <<: *runtime
+  mem_limit: 1024m
+  cpus: 1.0
+  environment:
+    SPARK_DAEMON_MEMORY: 128m
+  depends_on:
+    spark-master:
+      condition: service_healthy
+  healthcheck:
+    test: [CMD, python3, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8081', timeout=3)"]
+    interval: 5s
+    timeout: 4s
+    retries: 24
+    start_period: 10s
+
+services:
+  spark-master:
+    <<: *runtime
+    hostname: spark-master
+    mem_limit: 256m
+    cpus: 0.5
+    environment:
+      SPARK_DAEMON_MEMORY: 128m
+    command: [/opt/spark/bin/spark-class, org.apache.spark.deploy.master.Master, --host, spark-master, --port, '7077', --webui-port, '8080']
+    ports:
+      - '127.0.0.1:8080:8080'
+    healthcheck:
+      test: [CMD, python3, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/json/', timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 24
+      start_period: 10s
+
+  spark-worker-1:
+    <<: *worker
+    hostname: spark-worker-1
+    command: [/opt/spark/bin/spark-class, org.apache.spark.deploy.worker.Worker, --host, spark-worker-1, --cores, '1', --memory, 512m, --webui-port, '8081', spark://spark-master:7077]
+
+  spark-worker-2:
+    <<: *worker
+    hostname: spark-worker-2
+    command: [/opt/spark/bin/spark-class, org.apache.spark.deploy.worker.Worker, --host, spark-worker-2, --cores, '1', --memory, 512m, --webui-port, '8081', spark://spark-master:7077]
+
+  notebook:
+    <<: *runtime
+    hostname: notebook
+    mem_limit: 1536m
+    cpus: 1.0
+    environment:
+      SPARK_MASTER_URL: spark://spark-master:7077
+      SPARK_DRIVER_HOST: notebook
+      SPARK_EXPECTED_EXECUTORS: '2'
+      SPARK_EXPECTED_HOSTS: spark-worker-1,spark-worker-2
+      PYSPARK_SUBMIT_ARGS: --driver-memory 768m pyspark-shell
+    command: [python3, -m, jupyterlab, --ip=0.0.0.0, --port=8888, --no-browser, --ServerApp.root_dir=/workspace, --ServerApp.allow_remote_access=True]
+    ports:
+      - '127.0.0.1:8888:8888'
+      - '127.0.0.1:4040:4040'
+    depends_on:
+      spark-worker-1:
+        condition: service_healthy
+      spark-worker-2:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, python3, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8888/api', timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 24
+      start_period: 10s
+
+networks:
+  spark-network:
+    driver: bridge

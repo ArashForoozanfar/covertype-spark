@@ -1,0 +1,14 @@
+# Locally generated data and experiment state.
+/data/raw/
+/results/
+/final_assessment/
+/assessment_protocol/
+# Local editor/runtime files.
+**/.ipynb_checkpoints/
+**/__pycache__/
+*.pyc
+.DS_Store
+.Trash-*/
+*.log
+.env
+.venv/
