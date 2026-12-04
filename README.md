@@ -84,11 +84,6 @@ HDFS is not used and no multi-host speedup is claimed. Full runs can take hours.
 The saved Project Work execution recovered from executor losses during validation;
 its logs and discussion are preserved in the notebook.
 
-If an earlier copy of this project is running, stop its services from that copy's
-directory with `docker compose stop` before starting this one. The supplied
-configuration uses the same Compose project name and host ports. Stop services
-when finished with `docker compose stop`.
-
 ## Results and reproducibility
 
 The deterministic stratified split contains 406,705 training, 87,150 validation
@@ -112,15 +107,7 @@ not established.
 A fresh execution creates `results/`, `assessment_protocol/` and
 `final_assessment/`, in addition to the raw-data directory. These generated paths
 are excluded from Git. The notebooks contain the definitions needed to create
-them; historical fitted models are not required for a fresh execution. Keep
-completed assessment directories intact if resuming an existing run. Do not
-transfer partial assessment state from an old working directory into this copy.
-
-The submission notebooks and selected CSVs preserve the reviewed execution.
-Editorial changes affect narrative prose and console wording only. Model
-definitions, computation, numerical outputs and CSV values remain unchanged;
-no new Docker run was performed for the edits. A fresh reproduction retains the fixed protocol;
-the already observed test set must not be used to guide further tuning.
+them; historical fitted models are not required for a fresh execution.
 
 ## Reference
 
