@@ -17,9 +17,7 @@ interpretation, with executed outputs included.
 The [presentation](presentation/covertype-presentation.pptx) contains a 14-slide
 main talk and four appendix slides, with Course and Project Work sections clearly
 labelled. A [PDF copy](presentation/covertype-presentation.pdf) is also available.
-The [speaker notes](presentation/speaker-notes.md) provide a suggested
-13-minute 35-second delivery and supporting sources. The editable charts use the
-reviewed result CSVs. No model was rerun to prepare the presentation.
+The editable charts use the reviewed result CSVs. No model was rerun to prepare the presentation.
 
 ## Main test results
 
